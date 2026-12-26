@@ -1,0 +1,392 @@
+
+/* 
+   COMMON / DEFAULT STYLES
+ */
+
+.admin {
+  min-height: 70vh;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 32px 5%;
+  background: #fffaf5;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  text-align: left;
+}
+
+.admin-header {
+  margin-bottom: 30px;
+  text-align: center;
+  animation: adminFade 0.8s ease both;
+}
+
+.admin-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #c56a00;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.admin-header h1 {
+  margin: 0;
+  color: #111111;
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.admin-header h1 span {
+  color: #f28a0f;
+}
+
+.admin-header p {
+  margin: 8px 0 0;
+  color: #777777;
+  font-size: 13px;
+}
+
+.admin-heading-line {
+  width: 38px;
+  height: 3px;
+  margin: 13px auto 0;
+  border-radius: 5px;
+  background: #f28a0f;
+  animation: adminLine 2s ease-in-out infinite alternate;
+}
+
+@keyframes adminLine {
+  from {
+    width: 30px;
+  }
+  to {
+    width: 75px;
+  }
+}
+
+@keyframes adminFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.admin-message {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fff0dd;
+}
+
+/* Main layout */
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  width: 100%;
+}
+
+.admin-form,
+.admin-table {
+  min-width: 0;
+  border: 1px solid #ffe2bd;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+/* Add / Edit form */
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.admin-form h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.admin-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-form input,
+.admin-form select {
+  width: 100%;
+  height: 40px;
+  box-sizing: border-box;
+  padding: 0 10px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.admin-form small {
+  color: #c0392b;
+  font-weight: 500;
+}
+
+/* Buttons */
+
+.admin button {
+  padding: 8px 14px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  background: #ffffff;
+  font: 600 13px "Plus Jakarta Sans", sans-serif;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.admin button:hover {
+  border-color: #f28a0f;
+  color: #c56a00;
+}
+
+.admin button.primary {
+  border-color: #f28a0f;
+  background: #f28a0f;
+  color: #111111;
+}
+
+.admin button.primary:hover {
+  background: #e77b00;
+}
+
+.admin button.delete {
+  margin-left: 6px;
+  border-color: #c0392b;
+  color: #c0392b;
+}
+
+.admin button.delete:hover {
+  background: #c0392b;
+  color: #ffffff;
+}
+
+/* Product table */
+
+.admin-table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.admin th {
+  background: #111111;
+  color: #ffffff;
+}
+
+.admin th,
+.admin td {
+  padding: 12px;
+  border-bottom: 1px solid #eeeeee;
+  text-align: left;
+}
+
+.admin td:last-child {
+  white-space: nowrap;
+}
+
+/* 
+   1. DESKTOP
+ */
+
+@media (min-width: 1024px) {
+  .admin-layout {
+    grid-template-columns: 300px minmax(0, 1fr);
+  }
+}
+
+/* 
+   2. TABLET
+ */
+
+@media (min-width: 601px) and (max-width: 1023px) {
+  .admin {
+    padding: 24px 20px;
+  }
+
+  .admin-header h1 {
+    font-size: 32px;
+  }
+
+  .admin-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .admin-form {
+    width: 100%;
+  }
+
+  .admin-table {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .admin table {
+    min-width: 650px;
+  }
+}
+
+/* 
+   3. MOBILE
+ */
+
+@media (max-width: 600px) {
+  .admin {
+    padding: 18px 12px;
+  }
+
+  .admin-header {
+    margin-bottom: 24px;
+  }
+
+  .admin-header h1 {
+    font-size: 27px;
+  }
+
+  .admin-header p {
+    font-size: 12px;
+  }
+
+  .admin-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .admin-form {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .admin-form input,
+  .admin-form select {
+    font-size: 13px;
+  }
+
+  /* Convert table into product cards */
+
+  .admin-table {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    overflow: visible;
+    border: none;
+    background: transparent;
+  }
+
+  .admin table {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    border-collapse: separate;
+  }
+
+  .admin thead {
+    display: none;
+  }
+
+  .admin tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .admin tbody tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #ffe2bd;
+    border-radius: 12px;
+    background: #ffffff;
+  }
+
+  .admin tbody td {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 9px 6px;
+    border: none;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  
+
+  .admin tbody td:first-child {
+    grid-column: 1 / -1;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+
+  .admin tbody td:nth-child(2)::before {
+    content: "Category";
+  }
+
+  .admin tbody td:nth-child(3)::before {
+    content: "Price";
+  }
+
+  .admin tbody td:nth-child(4)::before {
+    content: "Stock";
+  }
+
+  .admin tbody td:nth-child(2)::before,
+  .admin tbody td:nth-child(3)::before,
+  .admin tbody td:nth-child(4)::before {
+    margin-bottom: 4px;
+    color: #888888;
+    font-size: 11px;
+  }
+
+
+  .admin tbody td:last-child {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 12px;
+    border-top: 1px solid #eeeeee;
+  }
+
+  .admin tbody td:last-child::before {
+    content: "Actions";
+    margin-right: auto;
+    color: #888888;
+    font-size: 12px;
+  }
+
+  .admin tbody td:last-child button {
+    margin: 0;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
