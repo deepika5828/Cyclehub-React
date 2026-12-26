@@ -19,7 +19,6 @@ Week 5 task, InfoBerg Technologies PERN training.
 ## Tech used
 React, Vite, React Router, Redux Toolkit, Axios, json-server
 
-## Screenshots
 ### Home
 ![Home desktop](public/images/home-desktop.png)
 ![Home mobile](public/images/home-mobile.png)
@@ -28,11 +27,6 @@ React, Vite, React Router, Redux Toolkit, Axios, json-server
 ![Shop desktop](public/images/shop-desktop.png)
 ![Shop mobile](public/images/shop-mobile.png)
 
-
 ### Cart
 ![Cart desktop](public/images/cart-desktop.png)
 ![Cart mobile](public/images/cart-mobile.png)
-
-### Admin
-![Admin desktop](public/images/admin-desktop.png)
-![Admin mobile](public/images/admin-mobile.png)
