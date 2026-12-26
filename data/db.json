@@ -1,0 +1,140 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Hero Sprint 26T",
+      "brand": "Hero",
+      "category": "Cycles",
+      "price": 9690,
+      "stock": 3,
+      "image": "/images/Hero_sprint.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Appgrow Python 26T",
+      "brand": "Appgrow",
+      "category": "Cycles",
+      "price": 14484,
+      "stock": 0,
+      "image": "/images/Appgrow Mountain Bike.png"
+    },
+    {
+      "id": "3",
+      "name": "Firefox Dominator+ 26T",
+      "brand": "Firefox",
+      "category": "Cycles",
+      "price": 20990,
+      "stock": 8,
+      "image": "/images/Firefox Dominator26T.avif"
+    },
+    {
+      "id": "4",
+      "name": "Merida Big.Nine 300",
+      "brand": "Merida",
+      "category": "Cycles",
+      "price": 65000,
+      "stock": 5,
+      "image": "/images/meridacycle.jpeg"
+    },
+    {
+      "id": "5",
+      "name": "Hero Lectro",
+      "brand": "Hero",
+      "category": "Cycles",
+      "price": 15000,
+      "stock": 10,
+      "image": "/images/Hero_lectro.jpeg"
+    },
+    {
+      "id": "6",
+      "name": "BTWIN Rockrider ST50 24-inch",
+      "brand": "BTWIN",
+      "category": "Kids",
+      "price": 7999,
+      "stock": 7,
+      "image": "/images/BTWIN Rockrider.png"
+    },
+    {
+      "id": "7",
+      "name": "Firefox Flytron 20T",
+      "brand": "Firefox",
+      "category": "Kids",
+      "price": 8100,
+      "stock": 5,
+      "image": "/images/Firefx-20T.jpeg"
+    },
+    {
+      "id": "8",
+      "name": "Hero Boomer 16T",
+      "brand": "Hero",
+      "category": "Kids",
+      "price": 5499,
+      "stock": 6,
+      "image": "/images/HeroBoomer.jpeg"
+    },
+    {
+      "id": "9",
+      "name": "BTwin Kids Cycle",
+      "brand": "BTwin",
+      "category": "Kids",
+      "price": 6500,
+      "stock": 0,
+      "image": "/images/btwin-rockrider.jpg"
+    },
+    {
+      "id": "11",
+      "name": "ROCKBROS Bicycle Phone Holder",
+      "brand": "ROCKBROS",
+      "category": "Accessories",
+      "price": 1299,
+      "stock": 10,
+      "image": "/images/Rockbrosphhold.jpeg"
+    },
+    {
+      "id": "11",
+      "name": "Flare R City Rear Light",
+      "brand": "Trek",
+      "category": "Accessories",
+      "price": 4199,
+      "stock": 8,
+      "image": "/images/Saftylight.jpeg"
+    },
+    {
+      "id": "12",
+      "name": "Cycling Helmet",
+      "brand": "Decathlon",
+      "category": "Accessories",
+      "price": 1000,
+      "stock": 15,
+      "image": "images/decathlon_helmet.jpeg"
+    },
+    {
+      "id": "13",
+      "name": "Mini Air Pump",
+      "brand": "Decathlon",
+      "category": "Accessories",
+      "price": 599,
+      "stock": 10,
+      "image": "/images/Airpump.jpg"
+    },
+    {
+      "id": "14",
+      "name": "Cycling Gloves",
+      "brand": "Rockbros",
+      "category": "Accessories",
+      "price": 799,
+      "stock": 0,
+      "image": "/images/Rockbros.jpeg"
+    },
+    {
+      "name": "TOPEAK Aero Wedge Pack",
+      "brand": "Topeak",
+      "category": "Accessories",
+      "price": 1499,
+      "stock": 4,
+      "image": "images/topeaksaddle_bag.jpeg",
+      "id": "WPbDgDO2AfA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
