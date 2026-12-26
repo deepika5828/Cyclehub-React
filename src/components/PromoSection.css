@@ -1,0 +1,171 @@
+.promo {
+  padding: 40px 6%;
+  background: #fffaf5;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  text-align: left;
+}
+.promo-banners {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.promo-banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 12px;
+  min-height: 220px;
+  padding: 24px 28px;
+  border: 1px solid #ffe2bd;
+  border-radius: 20px;
+  transition:
+    translate 0.3s,
+    box-shadow 0.3s;
+}
+.promo-banner:hover {
+  translate: 0 -4px;
+  box-shadow: 0 12px 26px rgba(242, 138, 15, 0.18);
+}
+.promo-banner.dark {
+  background: #fff1df;
+}
+.promo-banner.light {
+  background: #f4f1ee;
+  border-color: #e8e1da;
+}
+
+.promo-text span {
+  color: #c56a00;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.promo .promo-text h3 {
+  margin: 6px 0;
+  color: #111111;
+  font-size: 24px;
+  line-height: 1.2;
+}
+.promo-text p {
+  margin: 0 0 16px;
+  color: #555555;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.promo-text a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: #111111;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.promo-text a:hover {
+  background: #f28a0f;
+  color: #111111;
+}
+
+/* multiply removes the white photo background */
+.promo-banner img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.promo-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #ffe2bd;
+  border-radius: 16px;
+  background: #ffffff;
+}
+.promo-benefits div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #c56a00;
+}
+.promo-benefits p {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  color: #111111;
+  font-size: 14px;
+}
+.promo-benefits small {
+  color: #777777;
+}
+
+@media (max-width: 900px) {
+  .promo-banners {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .promo {
+    padding: 16px 10px;
+  }
+  .promo-banners {
+    gap: 10px;
+  }
+
+  .promo-banner {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    min-height: 160px;
+    padding: 14px;
+  }
+  .promo .promo-text h3 {
+    font-size: 17px;
+  }
+  .promo-text p {
+    margin-bottom: 10px;
+    font-size: 11px;
+  }
+  .promo-text a {
+    padding: 7px 12px;
+    font-size: 11px;
+  }
+  .promo-banner img {
+    height: 120px;
+  }
+  .promo-banner.dark img {
+    scale: 1.2;
+  }
+
+  .promo-benefits {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-top: 10px;
+    padding: 12px 6px;
+  }
+  .promo-benefits div {
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 6px;
+    text-align: center;
+  }
+  .promo-benefits svg {
+    width: 22px;
+    height: 22px;
+  }
+  .promo-benefits p {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+  .promo-benefits small {
+    font-size: 10px;
+  }
+}
