@@ -30,3 +30,7 @@ React, Vite, React Router, Redux Toolkit, Axios, json-server
 ### Cart
 ![Cart desktop](public/images/cart-desktop.png)
 ![Cart mobile](public/images/cart-mobile.png)
+
+### Admin
+![Admin desktop](public/images/admin-desktop.png)
+![Admin mobile](public/images/admin-mobile.png)
