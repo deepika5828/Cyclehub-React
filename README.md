@@ -34,3 +34,10 @@ React, Vite, React Router, Redux Toolkit, Axios, json-server
 ### Admin
 ![Admin desktop](public/images/admin-desktop.png)
 ![Admin mobile](public/images/admin-mobile.png)
+
+### Products
+![Products desktop](public/images/products-desktop.png)
+![products mobile](/public/images/products-mobile.png)
+
+### Filters
+![Filters mobile](public/images/filter-mobile.png)
